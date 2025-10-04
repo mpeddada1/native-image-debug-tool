@@ -1,0 +1,26 @@
+[
+  {
+    "name": "org.apache.arrow.memory.RootAllocator",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.apache.arrow.memory.DefaultAllocationManager",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.apache.arrow.memory.NettyAllocationManager",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.apache.arrow.memory.UnsafeAllocationManager",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.apache.arrow.memory.BaseAllocator$Config",
+    "allDeclaredConstructors": true
+  },
+  {
+    "name": "org.apache.arrow.memory.DefaultAllocationManagerOption",
+    "allDeclaredConstructors": true
+  }
+]
